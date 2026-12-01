@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T07:21:19.699Z",
+  "generatedAt": "2026-12-01T07:15:00.576Z",
   "gh": {
-    "contributionsYear": 862,
-    "privateContributions": 852,
+    "contributionsYear": 864,
+    "privateContributions": 854,
     "publicCommits": 5,
     "repos": 2285,
     "originals": 73,
@@ -10,10 +10,6 @@
     "since": 2015,
     "years": 11,
     "weeks": [
-      {
-        "start": "2026-09-27",
-        "total": 16
-      },
       {
         "start": "2026-10-04",
         "total": 1
@@ -41,6 +37,10 @@
       {
         "start": "2026-11-15",
         "total": 105
+      },
+      {
+        "start": "2026-11-22",
+        "total": 58
       }
     ]
   }
